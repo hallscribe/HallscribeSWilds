@@ -1,0 +1,44 @@
+{
+  "block.hallscribeswilds.cypress_sapling": "Cypress Sapling",
+  "block.hallscribeswilds.potted_cypress_sapling": "Potted Cypress Sapling",
+
+  "block.hallscribeswilds.belly_bush": "Belly Bush",
+
+  "block.hallscribeswilds.cypress_log": "Cypress Log",
+  "block.hallscribeswilds.cypress_wood": "Cypress Wood",
+  "block.hallscribeswilds.stripped_cypress_log": "Stripped Cypress Log",
+  "block.hallscribeswilds.stripped_cypress_wood": "Stripped Cypress Wood",
+  "block.hallscribeswilds.cypress_leaves": "Cypress Leaves",
+
+  "block.hallscribeswilds.cypress_planks": "Cypress Planks",
+  "block.hallscribeswilds.cypress_stairs": "Cypress Stairs",
+  "block.hallscribeswilds.cypress_slab": "Cypress Slab",
+  "block.hallscribeswilds.cypress_button": "Cypress Button",
+  "block.hallscribeswilds.cypress_pressure_plate": "Cypress Pressure Plate",
+  "block.hallscribeswilds.cypress_fence": "Cypress Fence",
+  "block.hallscribeswilds.cypress_fence_gate": "Cypress Fence Gate",
+  "block.hallscribeswilds.cypress_door": "Cypress Door",
+  "block.hallscribeswilds.cypress_trapdoor": "Cypress Trapdoor",
+
+  "block.hallscribeswilds.raffy": "Raffy",
+  "block.hallscribeswilds.raffy_stairs": "Raffy Stairs",
+  "block.hallscribeswilds.raffy_slab": "Raffy Slab",
+  "block.hallscribeswilds.raffy_wall": "Raffy Wall",
+
+  "block.hallscribeswilds.cobbled_raffy": "Cobbled Raffy",
+  "block.hallscribeswilds.cobbled_raffy_stairs": "Cobbled Raffy Stairs",
+  "block.hallscribeswilds.cobbled_raffy_slab": "Cobbled Raffy Slab",
+  "block.hallscribeswilds.cobbled_raffy_wall": "Cobbled Raffy Wall",
+
+  "block.hallscribeswilds.polished_raffy": "Polished Raffy",
+  "block.hallscribeswilds.polished_raffy_stairs": "Polished Raffy Stairs",
+  "block.hallscribeswilds.polished_raffy_slab": "Polished Raffy Slab",
+  "block.hallscribeswilds.polished_raffy_wall": "Polished Raffy Wall",
+
+  "block.hallscribeswilds.polished_raffy_bricks": "Polished Raffy Bricks",
+  "block.hallscribeswilds.polished_raffy_brick_stairs": "Polished Raffy Brick Stairs",
+  "block.hallscribeswilds.polished_raffy_brick_slab": "Polished Raffy Brick Slab",
+  "block.hallscribeswilds.polished_raffy_brick_wall": "Polished Raffy Brick Wall",
+
+  "creativemodetab.hallscribeswilds.hallscribeswilds": "Hallscribe's Wilds"
+}

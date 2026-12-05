@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "hallscribeswilds:cypress_door",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "hallscribeswilds:cypress_door"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

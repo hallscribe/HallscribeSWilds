@@ -1,0 +1,18 @@
+// 26.3	-999999999-01-01T00:00:00	Hallscribe's Wilds/Tags for minecraft:block
+54963f586de899be80a9ff0838508b7d1db3fa9b data/hallscribeswilds/tags/block/cypress_logs.json
+da34aa8f7741deab8237dad24c483cb86f9da218 data/hallscribeswilds/tags/block/raffy_blocks.json
+f12a49cd444576cfdb771e009010caf9caebba42 data/minecraft/tags/block/fence_gates.json
+82c8d7168f967e8f93a26d6fd767f6d17155cfd3 data/minecraft/tags/block/flower_pots.json
+7b3d4b98a6136ee295f90da404fc3bad11fe2672 data/minecraft/tags/block/leaves.json
+10b3db558ca6c4d281d90acbd88d7debacf817cf data/minecraft/tags/block/logs.json
+9d146c909f62cea929df3f06f696da668985abf3 data/minecraft/tags/block/mineable/pickaxe.json
+a91f3c8642ab146af1b0e1a05dc88277bf05f4ee data/minecraft/tags/block/planks.json
+f63a35711587d87c20660ccf324175666fee19bd data/minecraft/tags/block/shears_minor_breaking_speed.json
+d384e03d7ab5f1ab8400ae9f5db6ce7333b73301 data/minecraft/tags/block/walls.json
+6c61c16a4aff083a3398ad9adaff6a978eccd97b data/minecraft/tags/block/wooden_buttons.json
+05dc062ebf04ef5131d2bd7bc81ac02156d11b98 data/minecraft/tags/block/wooden_doors.json
+84003f1d453540f8f27cd53556826d7a3c5a6daa data/minecraft/tags/block/wooden_fences.json
+2d9a22a4148e2d9bab310396134b349a955aab45 data/minecraft/tags/block/wooden_pressure_plates.json
+bc7631346bc63eb78b4f88522dca6cd98dd86818 data/minecraft/tags/block/wooden_slabs.json
+4c6af1a6ae5dbf7acc4bd6faee940b1bc1824607 data/minecraft/tags/block/wooden_stairs.json
+a9b954c84a67ac98c5208b87df9d384ee3ab63eb data/minecraft/tags/block/wooden_trapdoors.json

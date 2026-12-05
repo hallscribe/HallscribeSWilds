@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "hallscribeswilds:polished_raffy_bricks",
+  "result": {
+    "id": "hallscribeswilds:polished_raffy_brick_slab"
+  }
+}

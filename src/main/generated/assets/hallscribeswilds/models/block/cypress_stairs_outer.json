@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "hallscribeswilds:block/cypress_planks",
+    "side": "hallscribeswilds:block/cypress_planks",
+    "top": "hallscribeswilds:block/cypress_planks"
+  }
+}

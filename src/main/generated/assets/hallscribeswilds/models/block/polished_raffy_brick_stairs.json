@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "hallscribeswilds:block/polished_raffy_bricks",
+    "side": "hallscribeswilds:block/polished_raffy_bricks",
+    "top": "hallscribeswilds:block/polished_raffy_bricks"
+  }
+}

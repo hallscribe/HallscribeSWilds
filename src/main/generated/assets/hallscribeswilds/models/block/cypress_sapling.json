@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "hallscribeswilds:block/cypress_sapling"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "hallscribeswilds:block/cypress_slab"
+    },
+    "type=double": {
+      "model": "hallscribeswilds:block/cypress_planks"
+    },
+    "type=top": {
+      "model": "hallscribeswilds:block/cypress_slab_top"
+    }
+  }
+}

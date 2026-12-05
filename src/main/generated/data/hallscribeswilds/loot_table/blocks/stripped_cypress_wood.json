@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hallscribeswilds:stripped_cypress_wood"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

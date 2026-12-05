@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "hallscribeswilds:polished_raffy",
+  "result": {
+    "id": "hallscribeswilds:polished_raffy_wall"
+  }
+}

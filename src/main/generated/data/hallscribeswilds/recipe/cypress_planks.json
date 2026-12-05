@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    "#hallscribeswilds:cypress_logs"
+  ],
+  "result": {
+    "count": 4,
+    "id": "hallscribeswilds:cypress_planks"
+  }
+}

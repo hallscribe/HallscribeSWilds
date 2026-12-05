@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "hallscribeswilds:block/raffy",
+    "side": "hallscribeswilds:block/raffy",
+    "top": "hallscribeswilds:block/raffy"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "hallscribeswilds:raffy",
+  "result": {
+    "id": "hallscribeswilds:raffy_stairs"
+  }
+}

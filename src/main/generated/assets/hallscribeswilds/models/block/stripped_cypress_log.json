@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "hallscribeswilds:block/stripped_cypress_log_top",
+    "side": "hallscribeswilds:block/stripped_cypress_log"
+  }
+}

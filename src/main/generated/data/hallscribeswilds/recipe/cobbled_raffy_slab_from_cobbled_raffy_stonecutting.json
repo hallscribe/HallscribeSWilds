@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "hallscribeswilds:cobbled_raffy",
+  "result": {
+    "id": "hallscribeswilds:cobbled_raffy_slab"
+  }
+}

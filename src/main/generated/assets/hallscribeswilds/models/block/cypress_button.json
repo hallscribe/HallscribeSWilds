@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "hallscribeswilds:block/cypress_planks"
+  }
+}

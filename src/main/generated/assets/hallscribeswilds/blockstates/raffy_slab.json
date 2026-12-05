@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "hallscribeswilds:block/raffy_slab"
+    },
+    "type=double": {
+      "model": "hallscribeswilds:block/raffy"
+    },
+    "type=top": {
+      "model": "hallscribeswilds:block/raffy_slab_top"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raffy": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hallscribeswilds:raffy"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hallscribeswilds:raffy_slab_from_raffy_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raffy"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hallscribeswilds:raffy_slab_from_raffy_stonecutting"
+    ]
+  }
+}
